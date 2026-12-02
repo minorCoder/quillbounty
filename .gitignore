@@ -1,0 +1,7 @@
+node_modules/
+.DS_Store
+demo/*.png
+demo/*.aiff
+demo/*.wav
+*.key
+.env

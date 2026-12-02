@@ -1,0 +1,11 @@
+{
+  "name": "quillbounty",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "QuillBounty: On-chain Proof-of-Work Bounty Escrow Realm on Gno.land (Onyx Testnet) with AI Agent MCP Bridge",
+  "scripts": {
+    "mcp": "node mcp-server/server.mjs",
+    "test": "node --test mcp-server/test/mcp.test.mjs"
+  },
+  "license": "MIT"
+}
